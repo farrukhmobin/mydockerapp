@@ -1,0 +1,5 @@
+mysql_data/
+*.log
+.env
+vendor/
+node_modules/
